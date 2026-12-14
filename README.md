@@ -187,6 +187,8 @@ The model achieves strong performance on Arabic NER:
 PFE Project - Arabic NER Research
 
 ## License
+Copyright © 2026 Khalil Ayeb. All rights reserved for my original contributions. [Request written permission](https://github.com/ayebkalil/arabic-ner-project/issues/new) before reusing my work unless an existing license or applicable law permits it. Earlier MIT grants remain valid for the material they cover. See the [copyright notice](LICENSE).
+
 This project is for research purposes. Check original dataset and model licenses.
 
 ---

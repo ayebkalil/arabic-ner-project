@@ -1,21 +1,21 @@
-MIT License
+Copyright (c) 2026 Khalil Ayeb. All rights reserved.
 
-Copyright (c) 2026 ayebkalil
+This notice covers original work in this repository for which Khalil Ayeb
+holds the copyright. You may view the project and exercise the rights
+provided by GitHub's Terms of Service, including forking on GitHub.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Please obtain prior written permission from Khalil Ayeb before using,
+copying, modifying, distributing or selling that work, except where
+applicable law or an existing license permits it.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Other contributors retain their rights. Third-party software, datasets,
+models and media remain subject to their respective licenses.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Earlier MIT grants remain in effect for the material they cover. This
+notice applies to new original contributions by Khalil Ayeb unless he
+expressly licenses them under different terms.
+
+The earlier MIT license is preserved in LICENSE-MIT.txt.
+
+Permission requests
+https://github.com/ayebkalil/arabic-ner-project/issues/new
